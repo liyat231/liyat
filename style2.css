@@ -1,0 +1,15 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100dvh;
+}
+.boxie{
+    height: 500px;
+    width: 500px;
+    background-color: rgb(255, 0, 247);
+    margin: 50px;
+    padding: 100px;
+    box-sizing: border-box;
+    border: 75px solid rgb(255, 0, 0);
+    display: inline;
+}
